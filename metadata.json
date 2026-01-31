@@ -1,0 +1,7 @@
+{
+  "name": "Kanjivision AI",
+  "description": "A high-performance Kanji recognition and learning system using Computer Vision and the Gemini API. Recognizes handwritten and printed characters with detailed linguistic insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
